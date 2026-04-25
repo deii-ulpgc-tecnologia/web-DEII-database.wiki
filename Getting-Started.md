@@ -1,6 +1,6 @@
 # Requisitos
-- Python
-- Dependencias del proyecto
+- Python 3.14.3
+- Dependencias del proyecto `requirements.txt`
 - Base de datos PostgreSQL configurada
 
 # Instalación
