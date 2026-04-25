@@ -1,12 +1,10 @@
-# Authentication
-
 La API usa autenticación JWT.
 
 ### Nota
 
 El login usa `username`, no `email`.
 
-## Obtener token
+# Obtener token
 Haz una petición `POST` a:
 
 ```text
@@ -37,7 +35,7 @@ Respuesta esperada:
 }
 ```
 
-## Verificar token
+# Verificar token
 
 Haz una petición `POST` a:
 ```text
@@ -62,7 +60,7 @@ curl -X POST http://127.0.0.1:8000/api/login/verify/ \
 
 Si el token es válido, la respuesta será `200 OK`.
 
-## Usar token en rutas protegidas
+# Usar token en rutas protegidas
 
 Incluye el token en la cabecera:
 
